@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Future Doctor | AI Healthcare Innovator</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(-45deg,#0f2027,#203a43,#2c5364,#1c1c1c);
+    background-size:400% 400%;
+    animation:gradientBG 15s ease infinite;
+    color:white;
+}
+
+/* Animated Background */
+@keyframes gradientBG{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* Floating Circles */
+.circle{
+    position:fixed;
+    border-radius:50%;
+    background:rgba(255,255,255,0.1);
+    animation:float 20s infinite;
+    z-index:-1;
+}
+
+.circle:nth-child(1){
+    width:150px;
+    height:150px;
+    left:10%;
+    top:70%;
+}
+.circle:nth-child(2){
+    width:100px;
+    height:100px;
+    left:70%;
+    top:20%;
+}
+.circle:nth-child(3){
+    width:200px;
+    height:200px;
+    left:40%;
+    top:80%;
+}
+
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-40px);}
+    100%{transform:translateY(0);}
+}
+
+/* Navbar */
+nav{
+    position:fixed;
+    width:100%;
+    padding:15px 50px;
+    display:flex;
+    justify-content:space-between;
+    background:rgba(0,0,0,0.5);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+nav h2{
+    color:#00f7ff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00f7ff;
+}
+
+/* Sections */
+section{
+    min-height:100vh;
+    padding:100px 10%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+/* Hero */
+.hero{
+    text-align:center;
+}
+
+.hero img{
+    width:200px;
+    border-radius:50%;
+    margin-bottom:20px;
+    box-shadow:0 0 30px #00f7ff;
+    animation:pulse 3s infinite;
+}
+
+@keyframes pulse{
+    0%{box-shadow:0 0 10px #00f7ff;}
+    50%{box-shadow:0 0 40px #00f7ff;}
+    100%{box-shadow:0 0 10px #00f7ff;}
+}
+
+.typing{
+    font-size:22px;
+    color:#00f7ff;
+    height:30px;
+}
+
+/* Cards */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:rgba(255,255,255,0.1);
+    padding:20px;
+    border-radius:15px;
+    backdrop-filter:blur(10px);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    background:rgba(0,247,255,0.2);
+}
+
+/* Button */
+button{
+    padding:10px 20px;
+    background:#00f7ff;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:rgba(0,0,0,0.6);
+}
+</style>
+</head>
+<body>
+
+<div class="circle"></div>
+<div class="circle"></div>
+<div class="circle"></div>
+
+<nav>
+<h2>Future Doctor 🚀</h2>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#ai">AI Vision</a></li>
+</ul>
+</nav>
+
+<section class="hero" id="home">
+<img src="https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0" alt="Student">
+<h1>Hello, I'm a Class 9 Science Explorer 👩‍⚕️</h1>
+<div class="typing" id="typing"></div>
+</section>
+
+<section id="about">
+<h2>About Me 🧪</h2>
+<p>
+I am a passionate Class 9 student who loves Science, Coding, and Robotics.
+My dream is to become a Doctor in the future and combine Artificial Intelligence
+with Healthcare to save lives and improve medical diagnosis.
+</p>
+<br>
+<img src="https://images.unsplash.com/photo-1581093588401-16f41f3a2f8c" width="100%" style="border-radius:15px;">
+</section>
+
+<section id="skills">
+<h2>My Skills 🤖</h2>
+<div class="cards">
+<div class="card">
+<h3>Science Research</h3>
+<p>Exploring Biology, Physics & Chemistry experiments.</p>
+</div>
+<div class="card">
+<h3>Robotics</h3>
+<p>Building smart robots using Arduino and sensors.</p>
+</div>
+<div class="card">
+<h3>Coding</h3>
+<p>HTML, CSS, JavaScript & beginner Python projects.</p>
+</div>
+<div class="card">
+<h3>AI Concepts</h3>
+<p>Learning Machine Learning & Healthcare AI models.</p>
+</div>
+</div>
+</section>
+
+<section id="ai">
+<h2>My AI in Healthcare Vision 🧬</h2>
+<p>
+In the future, I want to develop an AI-powered health assistant
+that can detect diseases early using voice, symptoms, and wearable devices.
+This system will help doctors make faster and accurate decisions.
+</p>
+<button onclick="showIdea()">Click to See My Innovation Idea 💡</button>
+<p id="idea"></p>
+</section>
+
+<footer>
+© 2026 Future Doctor | Designed with Passion for Science & AI
+</footer>
+
+<script>
+// Typing Effect
+const textArray = [
+"Future Doctor 👩‍⚕️",
+"Robotics Enthusiast 🤖",
+"AI Healthcare Innovator 🧠",
+"Science Explorer 🔬"
+];
+
+let typingElement = document.getElementById("typing");
+let textIndex = 0;
+let charIndex = 0;
+
+function typeEffect(){
+    if(charIndex < textArray[textIndex].length){
+        typingElement.innerHTML += textArray[textIndex].charAt(charIndex);
+        charIndex++;
+        setTimeout(typeEffect,100);
+    }else{
+        setTimeout(eraseEffect,1500);
+    }
+}
+
+function eraseEffect(){
+    if(charIndex > 0){
+        typingElement.innerHTML = textArray[textIndex].substring(0,charIndex-1);
+        charIndex--;
+        setTimeout(eraseEffect,50);
+    }else{
+        textIndex = (textIndex+1)%textArray.length;
+        setTimeout(typeEffect,500);
+    }
+}
+
+typeEffect();
+
+// AI Idea Button
+function showIdea(){
+    document.getElementById("idea").innerHTML =
+    "My idea is to create a Smart AI Stethoscope 🎧 that analyzes heartbeat patterns using Machine Learning and alerts doctors instantly through a mobile app.";
+}
+</script>
+
+</body>
+</html>
